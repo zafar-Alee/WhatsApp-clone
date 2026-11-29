@@ -1,3 +1,4 @@
+
 # WhatsApp Clone (Android)
 
 A work-in-progress Android project inspired by WhatsApp, built to **learn and practice UI design, navigation, and app interactions**.  
